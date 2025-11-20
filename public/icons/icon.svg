@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Kooj Ticketing logo">
+  <rect width="120" height="120" rx="20" fill="#0f172a" />
+  <path
+    d="M28 38h28v10h-18v24h-10V38zm46 0h18c6.075 0 11 4.925 11 11v22c0 6.075-4.925 11-11 11H74V38zm10 10v24h8c.552 0 1-.448 1-1V49c0-.552-.448-1-1-1h-8zm-26 0h10v24H58z"
+    fill="#e2e8f0"
+  />
+</svg>
